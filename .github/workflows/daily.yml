@@ -2,8 +2,19 @@ name: Daily AI news
 
 on:
   schedule:
-    # UTC 22:00 = 北京时间 06:00
-    - cron: '0 22 * * *'
+    # 目标：北京时间 06:00 前后生成，允许延迟到 09:00 之前。
+    # GitHub 的 schedule 在整点/半点最拥堵，可能延迟数小时甚至被丢弃，
+    # 因此这里避开 00 分排了多条冗余触发（UTC + 8 = 北京时间）：
+    #   22:11 / 22:41 → 北京 06:11 / 06:41
+    #   23:11 / 23:41 → 北京 07:11 / 07:41
+    #   00:11 / 00:41 → 北京 08:11 / 08:41
+    # 第一条跑通的运行发布完之后，后续运行由 scripts/should-run.mjs 快速跳过。
+    - cron: '11 22 * * *'
+    - cron: '41 22 * * *'
+    - cron: '11 23 * * *'
+    - cron: '41 23 * * *'
+    - cron: '11 0 * * *'
+    - cron: '41 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,25 +30,35 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      run: ${{ steps.check.outputs.run }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check whether today's issue is already published
+        id: check
+        run: node scripts/should-run.mjs
+
       - name: Setup Node.js
+        if: steps.check.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
 
       - name: Install dependencies
+        if: steps.check.outputs.run == 'true'
         run: npm ci
 
       - name: Build site
+        if: steps.check.outputs.run == 'true'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
         run: npm run build
 
       - name: Commit generated content
+        if: steps.check.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,18 +71,21 @@ jobs:
           fi
 
       - name: Stage site files
+        if: steps.check.outputs.run == 'true'
         run: |
           mkdir -p _site
           cp -r issue en _site/
           cp index.html archive.html search-index.json feed.xml .nojekyll styles.css app.js favicon.svg _site/
 
       - name: Upload Pages artifact
+        if: steps.check.outputs.run == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
     needs: build
+    if: needs.build.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -12,6 +12,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "build:offline": "node scripts/build.mjs --offline",
+    "should-run": "node scripts/should-run.mjs",
     "clean": "node scripts/clean.mjs"
   },
   "engines": {

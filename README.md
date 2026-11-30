@@ -1,6 +1,6 @@
 # AI 日报 · ai-daily-news
 
-自动抓取 [Product Hunt](https://www.producthunt.com/)、[TechCrunch](https://techcrunch.com/category/artificial-intelligence/)、[量子位](https://www.qbitai.com/) 等 **11 个来源**的 AI 产品与行业动态，每天北京时间 **06:00** 生成一期可直接浏览的静态日报，同时提供**中文与英文**两个版本。
+自动抓取 [Product Hunt](https://www.producthunt.com/)、[TechCrunch](https://techcrunch.com/category/artificial-intelligence/)、[量子位](https://www.qbitai.com/) 等 **11 个来源**的 AI 产品与行业动态，每天北京时间 **06:00** 前后生成一期可直接浏览的静态日报，同时提供**中文与英文**两个版本。
 
 - 线上地址：<https://lorryrui.github.io/ai-daily-news/>（英文版 `…/en/`）
 - 纯静态：无需数据库与后端，产物由 GitHub Actions 定时抓取并部署到 GitHub Pages
@@ -15,6 +15,7 @@
 .
 ├── scripts/
 │   ├── build.mjs          # 构建入口：抓取 → 合并历史 → 渲染双语站点
+│   ├── should-run.mjs     # 定时触发的幂等检查：当天这期已发布就跳过
 │   ├── clean.mjs          # 清理生成产物（保留 data/）
 │   └── lib/
 │       ├── sources.mjs    # 内容源清单（feed / API、分类、权重）
@@ -42,6 +43,7 @@
 npm install          # 安装依赖（fast-xml-parser）
 npm run build        # 抓取最新内容并重新生成整个站点
 npm run build:offline # 不联网，只用 data/issues 里的数据重新渲染页面
+npm run should-run   # 查看定时任务会不会跳过（当天这期是否已发布）
 npm run clean        # 删除生成的 HTML / 索引 / feed（保留 data）
 ```
 
@@ -91,14 +93,28 @@ npx serve .
 
 ## 自动更新
 
-[`.github/workflows/daily.yml`](.github/workflows/daily.yml) 每天 `0 22 * * *`（UTC，即北京时间 06:00）执行：
+[`.github/workflows/daily.yml`](.github/workflows/daily.yml) 由 GitHub Actions 定时执行，目标是**北京时间 06:00 前后**发布当期日报。
 
-1. `npm ci` 安装依赖
-2. `npm run build` 抓取并生成页面
-3. 把新生成的数据与页面提交回仓库
-4. 通过 `actions/deploy-pages` 部署到 GitHub Pages
+GitHub 的 `schedule` 基于 cron 但并不保证准时：整点最拥堵，高峰期可能延迟数小时甚至直接丢弃。所以这里没有只排一个时间点，而是避开整点排了 6 条冗余触发：
 
-也可以在 Actions 页面手动 `workflow_dispatch` 触发一次。
+| cron (UTC) | 北京时间 |
+| --- | --- |
+| `11 22 * * *` | 06:11 |
+| `41 22 * * *` | 06:41 |
+| `11 23 * * *` | 07:11 |
+| `41 23 * * *` | 07:41 |
+| `11 0 * * *` | 08:11 |
+| `41 0 * * *` | 08:41 |
+
+每条触发的流程：
+
+1. `node scripts/should-run.mjs` 判断当天这一期是否已发布（`data/issues/<期号>.json` 的 `generatedAt` 已晚于北京时间当天 06:00，且 `issue/<期号>.html` 已存在），已发布则直接结束，不再抓取与部署
+2. `npm ci` 安装依赖
+3. `npm run build` 抓取并生成页面
+4. 把新生成的数据与页面提交回仓库
+5. 通过 `actions/deploy-pages` 部署到 GitHub Pages
+
+因此第一条跑通的运行发布完成后，后续几条会快速跳过，不会重复提交；如果前面几条都被 GitHub 丢弃或延迟，后面的仍能兜底，最晚在北京时间 09:00 之后不久完成。想立刻更新或忽略「已发布」检查，在 Actions 页面手动 `workflow_dispatch` 触发即可（手动触发不做跳过判断）。
 
 部署前需要在仓库 `Settings → Pages` 把 Source 设为 **GitHub Actions**；`package.json` 的 `homepage`、`SITE_URL` 变量与仓库实际的 Pages 地址保持一致即可。
 
