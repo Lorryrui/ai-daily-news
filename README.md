@@ -108,13 +108,15 @@ GitHub 的 `schedule` 基于 cron 但并不保证准时：整点最拥堵，高�
 
 每条触发的流程：
 
-1. `node scripts/should-run.mjs` 判断当天这一期是否已发布（`data/issues/<期号>.json` 的 `generatedAt` 已晚于北京时间当天 06:00，且 `issue/<期号>.html` 已存在），已发布则直接结束，不再抓取与部署
+1. `node scripts/should-run.mjs` 判断当天这一期是否已发布（`data/issues/<期号>.json` 的 `generatedAt` 已晚于北京时间当天 06:00，且 `issue/<期号>.html` 已存在），已发布则跳过下面的抓取与提交
 2. `npm ci` 安装依赖
 3. `npm run build` 抓取并生成页面
 4. 把新生成的数据与页面提交回仓库
-5. 通过 `actions/deploy-pages` 部署到 GitHub Pages
+5. 打包 `_site` 并通过 `actions/deploy-pages` 部署到 GitHub Pages
 
-因此第一条跑通的运行发布完成后，后续几条会快速跳过，不会重复提交；如果前面几条都被 GitHub 丢弃或延迟，后面的仍能兜底，最晚在北京时间 09:00 之后不久完成。想立刻更新或忽略「已发布」检查，在 Actions 页面手动 `workflow_dispatch` 触发即可（手动触发不做跳过判断）。
+因此第一条跑通的运行发布完成后，后续几条会快速跳过抓取与提交；但 `_site` 的打包与部署仍会执行一次，用的是仓库里已经提交好的产物，这样即使上一次运行在部署阶段失败，当天后续的定时触发也能自动补齐，不会留下「代码已更新、Pages 还是旧的」的状态。如果某一期确实抓不到新内容，`generatedAt` 不会刷新，剩下的几条会各自再抓一次，但构建产物与上一版一致、提交步骤会跳过，同样不会产生重复提交。
+
+想立刻更新或强制重新抓取，在 Actions 页面手动 `workflow_dispatch` 触发即可（手动触发不做跳过判断）。
 
 部署前需要在仓库 `Settings → Pages` 把 Source 设为 **GitHub Actions**；`package.json` 的 `homepage`、`SITE_URL` 变量与仓库实际的 Pages 地址保持一致即可。
 
