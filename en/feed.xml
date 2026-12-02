@@ -5,8 +5,413 @@
     <link>https://lorryrui.github.io/ai-daily-news/en/index.html</link>
     <description>A daily digest of AI product launches and industry news, aggregated from Product Hunt, TechCrunch and 40+ other sources. Published at 06:00 Beijing time.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:23:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:00:25 GMT</lastBuildDate>
     <atom:link href="https://lorryrui.github.io/ai-daily-news/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Wafflenote</title>
+      <link>https://www.producthunt.com/products/wafflenote</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/wafflenote</guid>
+      <pubDate>Wed, 02 Dec 2026 04:23:44 GMT</pubDate>
+      <description>Meeting notes for any call, on your PC or in the cloud</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Willow for Android</title>
+      <link>https://www.producthunt.com/products/willow-voice</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/willow-voice</guid>
+      <pubDate>Wed, 02 Dec 2026 02:02:47 GMT</pubDate>
+      <description>Turn your voice into ready-to-send text in any app</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Amazon Ergo</title>
+      <link>https://www.producthunt.com/products/amazon-ergo</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/amazon-ergo</guid>
+      <pubDate>Wed, 02 Dec 2026 01:51:30 GMT</pubDate>
+      <description>Amazon&#39;s open-weight coding AI at 400+ tokens/sec</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Friday</title>
+      <link>https://www.producthunt.com/products/friday-work</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/friday-work</guid>
+      <pubDate>Wed, 02 Dec 2026 01:25:36 GMT</pubDate>
+      <description>Claude Code writes it. Codex reviews it. You ship it.</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+      <pubDate>Wed, 02 Dec 2026 01:05:00 GMT</pubDate>
+      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Bringing dots to more people in ChatGPT</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Atelier Social MCP</title>
+      <link>https://www.producthunt.com/products/atelier-social-mcp</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/atelier-social-mcp</guid>
+      <pubDate>Tue, 01 Dec 2026 23:03:56 GMT</pubDate>
+      <description>Let your AI agent run your social media</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Next Gen Zaps by Zapier</title>
+      <link>https://www.producthunt.com/products/zapier</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/zapier</guid>
+      <pubDate>Tue, 01 Dec 2026 22:42:58 GMT</pubDate>
+      <description>Your agent builds the workflow. Zapier keeps it running.</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>REA Cloud</title>
+      <link>https://www.producthunt.com/products/rea-cloud</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/rea-cloud</guid>
+      <pubDate>Tue, 01 Dec 2026 22:32:14 GMT</pubDate>
+      <description>Reverse engineer software in your browser</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+      <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 GMT</pubDate>
+      <description>The Senator&#39;s warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 GMT</pubDate>
+      <description>The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:43 GMT</pubDate>
+      <description>Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &quot;proactive…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 GMT</pubDate>
+      <description>&quot;At least for the foreseeable future, there&#39;s a huge role for human beings in making sure the coding agent has the right information and the right context.&quot;</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 GMT</pubDate>
+      <description>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia&#39;s board to reinstate him.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:35:00 GMT</pubDate>
+      <description>OpenAI is also updating ChatGPT mobile app&#39;s design with a tab for dots.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>OpenAI just dropped the cost of Dots by $80 a month</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:00 GMT</pubDate>
+      <description>Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI&#39;s Dots AI agents will be available on ChatGPT&#39;s $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <description>By becoming an option in AWS&#39;s fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers&#39; data centers for the first time.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</title>
+      <link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:50 GMT</pubDate>
+      <description>The venture will use Reliance&#39;s businesses to develop and test AI products and tap Accenture&#39;s global customer base to sell them.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Motional goes driverless in Las Vegas</title>
+      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
+      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</guid>
+      <pubDate>Wed, 02 Dec 2026 12:27:57 GMT</pubDate>
+      <description>Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred websites and help…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Will Congress hunt Jensen Huang for sport?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>I guess he’s retired the leather. | Photo: AFP via Getty Images It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the &quot;Great Man&quot; theory of company value via Jensen Huang, but if…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>The unfolding Jensen Huang scandal: a timeline</title>
+      <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</guid>
+      <pubDate>Tue, 01 Dec 2026 23:45:58 GMT</pubDate>
+      <description>Our updated timeline of what&#39;s occurred since Nvidia co-founder and CEO Jensen Huang&#39;s resignation and reinstatement.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>You can now use Claude by talking to your Apple Watch</title>
+      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</guid>
+      <pubDate>Tue, 01 Dec 2026 23:25:16 GMT</pubDate>
+      <description>A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Google will allow you to opt out of AI training without losing your search history</title>
+      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+      <pubDate>Tue, 01 Dec 2026 22:15:33 GMT</pubDate>
+      <description>Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&#39;s a reversal of a policy change from…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</title>
+      <link>https://www.qbitai.com/2026/12/514404.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514404.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:22:10 GMT</pubDate>
+      <description>万亿参数，2200 Token/s</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</title>
+      <link>https://www.qbitai.com/2026/12/514400.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514400.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:04:44 GMT</pubDate>
+      <description>OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>倒计时7天！一年一度的AI年度大戏，不要错过！</title>
+      <link>https://www.qbitai.com/2026/12/514391.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514391.html</guid>
+      <pubDate>Wed, 02 Dec 2026 03:17:08 GMT</pubDate>
+      <description>12月9日，锁定MEET2027智能未来大会</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿</title>
+      <link>https://www.qbitai.com/2026/12/514369.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514369.html</guid>
+      <pubDate>Wed, 02 Dec 2026 02:10:47 GMT</pubDate>
+      <description>李斌：蔚来在国内还有翻倍空间</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent</title>
+      <link>https://www.qbitai.com/2026/12/514331.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514331.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:05:16 GMT</pubDate>
+      <description>明年要把72颗Rubin送进太空</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?</title>
+      <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:02:51 GMT</pubDate>
+      <description>After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of…</description>
+      <category>Latent Space</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid isPermaLink="true">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
+      <description>Hacker News 上获得 81 点支持、5 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Artists are quitting Instagram and Facebook over fears AI will steal their work</title>
+      <link>https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook</link>
+      <guid isPermaLink="true">https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook</guid>
+      <pubDate>Wed, 02 Dec 2026 18:33:38 GMT</pubDate>
+      <description>Hacker News 上获得 31 点支持、7 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>AI adoption is an org design problem</title>
+      <link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
+      <guid isPermaLink="true">https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</guid>
+      <pubDate>Wed, 02 Dec 2026 18:22:32 GMT</pubDate>
+      <description>Hacker News 上获得 74 点支持、40 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Gemini 4 Live and Gemini 4 Live Translate</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:13:01 GMT</pubDate>
+      <description>Hacker News 上获得 109 点支持、18 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</title>
+      <link>https://www.msn.com/en-us/news/other/ar-AA2ixkub</link>
+      <guid isPermaLink="true">https://www.msn.com/en-us/news/other/ar-AA2ixkub</guid>
+      <pubDate>Wed, 02 Dec 2026 16:23:29 GMT</pubDate>
+      <description>Hacker News 上获得 47 点支持、3 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>SubQSavant: 4M Context Window LLM</title>
+      <link>https://subq.ai/</link>
+      <guid isPermaLink="true">https://subq.ai/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:21:27 GMT</pubDate>
+      <description>Hacker News 上获得 41 点支持、9 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>AI &#39;prepping&#39; for the medium term</title>
+      <link>https://anil.recoil.org/notes/ai-prepping</link>
+      <guid isPermaLink="true">https://anil.recoil.org/notes/ai-prepping</guid>
+      <pubDate>Wed, 02 Dec 2026 16:04:33 GMT</pubDate>
+      <description>Hacker News 上获得 142 点支持、171 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>GameMaker adopts Godot&#39;s AI policy, hoping to establish consistency</title>
+      <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
+      <guid isPermaLink="true">https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
+      <pubDate>Wed, 02 Dec 2026 14:48:05 GMT</pubDate>
+      <description>Hacker News 上获得 181 点支持、176 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>Objections to &quot;AI&quot;</title>
+      <link>https://eugenrochko.com/robots</link>
+      <guid isPermaLink="true">https://eugenrochko.com/robots</guid>
+      <pubDate>Wed, 02 Dec 2026 14:34:39 GMT</pubDate>
+      <description>Hacker News 上获得 456 点支持、664 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>The Bitter Lesson Ate Your AI Factory</title>
+      <link>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</link>
+      <guid isPermaLink="true">https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:52:13 GMT</pubDate>
+      <description>Hacker News 上获得 329 点支持、264 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+</title>
+      <link>https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/</link>
+      <guid isPermaLink="true">https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/</guid>
+      <pubDate>Tue, 01 Dec 2026 22:28:49 GMT</pubDate>
+      <description>Hacker News 上获得 26 点支持、16 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
+    <item>
+      <title>How to dehumanize AI chatbots</title>
+      <link>https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots</link>
+      <guid isPermaLink="true">https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots</guid>
+      <pubDate>Tue, 01 Dec 2026 22:23:17 GMT</pubDate>
+      <description>Hacker News 上获得 30 点支持、83 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-03.html">AI Daily Brief</source>
+    </item>
     <item>
       <title>AssemblyAI now on SageMaker</title>
       <link>https://www.producthunt.com/products/assemblyai</link>
@@ -50,411 +455,6 @@
       <pubDate>Tue, 01 Dec 2026 16:58:29 GMT</pubDate>
       <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
       <category>Google DeepMind</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>OpenAI and AWS expand partnership at re:Invent</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
-      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-      <category>OpenAI</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Phanera</title>
-      <link>https://www.producthunt.com/products/phanera</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/phanera</guid>
-      <pubDate>Tue, 01 Dec 2026 16:29:29 GMT</pubDate>
-      <description>Open-source AI personas that usability test your website</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>HRun</title>
-      <link>https://www.producthunt.com/products/hrun</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/hrun</guid>
-      <pubDate>Tue, 01 Dec 2026 15:28:36 GMT</pubDate>
-      <description>Launch AI coding sessions across Mac &amp; SSH hosts in 1 click</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>opencommerce for Muse</title>
-      <link>https://www.producthunt.com/products/opencommerce</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/opencommerce</guid>
-      <pubDate>Tue, 01 Dec 2026 08:36:21 GMT</pubDate>
-      <description>Muse finds the best price and buys it for you</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Tend</title>
-      <link>https://www.producthunt.com/products/tend-6</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/tend-6</guid>
-      <pubDate>Tue, 01 Dec 2026 04:29:16 GMT</pubDate>
-      <description>let anyone book a paid meeting with you</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Orthogonal</title>
-      <link>https://www.producthunt.com/products/orthogonal</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/orthogonal</guid>
-      <pubDate>Tue, 01 Dec 2026 03:14:00 GMT</pubDate>
-      <description>The data marketplace for agents</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>AWS Quick Docs, Sheets &amp; Slides</title>
-      <link>https://www.producthunt.com/products/aws-quick-docs-sheets-slides</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/aws-quick-docs-sheets-slides</guid>
-      <pubDate>Tue, 01 Dec 2026 03:08:02 GMT</pubDate>
-      <description>Amazon&#39;s AI-native alternative to Microsoft Office</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Besydr</title>
-      <link>https://www.producthunt.com/products/besydr</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/besydr</guid>
-      <pubDate>Tue, 01 Dec 2026 01:59:56 GMT</pubDate>
-      <description>A self-learning supervisor for coding agents</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Aulopolis 2.0</title>
-      <link>https://www.producthunt.com/products/aulopolis-slides</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/aulopolis-slides</guid>
-      <pubDate>Tue, 01 Dec 2026 01:42:33 GMT</pubDate>
-      <description>Turn ideas into interactive web presentations with AI</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Inba</title>
-      <link>https://www.producthunt.com/products/inba</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/inba</guid>
-      <pubDate>Mon, 30 Nov 2026 22:58:20 GMT</pubDate>
-      <description>A group chat where your AI agents share context</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Meta’s Muse Charm is officially on sale</title>
-      <link>https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:11:18 GMT</pubDate>
-      <description>The social media giant&#39;s new line of AI wearables is officially on the market as one of this year&#39;s more expensive stocking stuffers.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 GMT</pubDate>
-      <description>SpaceX and Nvidia revealed the chip configuration for Elon Musk&#39;s future Starmind constellation.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:21:29 GMT</pubDate>
-      <description>Forty-two state attorneys general are trying to block Character.AI&#39;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&#39;s privacy policy.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Anthropic seemed poised to end privacy — then its research dropped</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
-      <pubDate>Tue, 01 Dec 2026 21:07:43 GMT</pubDate>
-      <description>For days, the AI world&#39;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>There’s a lot of open-source robotics data all of a sudden</title>
-      <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:50:04 GMT</pubDate>
-      <description>One nugget of data stood out from Hugging Face&#39;s semi-annual State of Open Source report: a giant rise in people sharing data from their robots.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
-      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
-      <pubDate>Tue, 01 Dec 2026 20:45:10 GMT</pubDate>
-      <description>Google plans to turn Search into a &quot;personal knowledge agent&quot; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:16:23 GMT</pubDate>
-      <description>SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
-      <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</guid>
-      <pubDate>Tue, 01 Dec 2026 18:59:25 GMT</pubDate>
-      <description>New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:45:00 GMT</pubDate>
-      <description>AWS&#39;s first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
-      <link>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:15:52 GMT</pubDate>
-      <description>Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-      <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:01:46 GMT</pubDate>
-      <description>CellGemma: Predicting cell responses to help accelerate cancer research</description>
-      <category>Google DeepMind</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Google expands its tools for publishers as search traffic dries up</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:24 GMT</pubDate>
-      <description>Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’</title>
-      <link>https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</guid>
-      <pubDate>Tue, 01 Dec 2026 15:21:28 GMT</pubDate>
-      <description>WASHINGTON, DC - DECEMBER 01: Nvidia CEO Jensen Huang (C) arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on December 01, 2026 in Washington, DC. Huang was…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Huang defends China chip strategy, denies national security violations</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 GMT</pubDate>
-      <description>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Nvidia reveals AI servers designed for SpaceX satellites that will launch next year</title>
-      <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</guid>
-      <pubDate>Tue, 01 Dec 2026 14:55:32 GMT</pubDate>
-      <description>Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</title>
-      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
-      <description>The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 GMT</pubDate>
-      <description>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-      <description>Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Anthropic says its AI hasn’t broken current encryption standards</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</guid>
-      <pubDate>Mon, 30 Nov 2026 23:06:28 GMT</pubDate>
-      <description>Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &quot;Cryptography Incident Review Group,&quot; followed by a to a bare-bones website. The site listed &quot;a group…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”</title>
-      <link>https://www.qbitai.com/2026/12/514312.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514312.html</guid>
-      <pubDate>Tue, 01 Dec 2026 15:03:19 GMT</pubDate>
-      <description>“造车不是主要瓶颈了”</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>让怪兽在游戏中跳“闪身步”，总共分几步？</title>
-      <link>https://www.qbitai.com/2026/12/514272.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514272.html</guid>
-      <pubDate>Tue, 01 Dec 2026 13:33:08 GMT</pubDate>
-      <description>技术红利正在向建模之外的制作链条扩散。</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</title>
-      <link>https://www.qbitai.com/2026/12/514239.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514239.html</guid>
-      <pubDate>Tue, 01 Dec 2026 10:30:08 GMT</pubDate>
-      <description>车上做决定和车下改模型，可以沿着同一条记录往回查</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片</title>
-      <link>https://www.qbitai.com/2026/12/514193.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514193.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:39:13 GMT</pubDate>
-      <description>用更少的Token，兑现更强的智能。</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</title>
-      <link>https://www.qbitai.com/2026/12/514133.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514133.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:25:58 GMT</pubDate>
-      <description>梗图、论文、CAD工程图全能重绘，还能拆开改</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</title>
-      <link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
-      <guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:18:12 GMT</pubDate>
-      <description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides…</description>
-      <category>Latent Space</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者</title>
-      <link>https://www.qbitai.com/2026/12/514127.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514127.html</guid>
-      <pubDate>Tue, 01 Dec 2026 05:02:59 GMT</pubDate>
-      <description>12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证</title>
-      <link>https://www.qbitai.com/2026/12/514115.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514115.html</guid>
-      <pubDate>Tue, 01 Dec 2026 04:01:15 GMT</pubDate>
-      <description>直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</title>
-      <link>https://www.qbitai.com/2026/12/514071.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514071.html</guid>
-      <pubDate>Tue, 01 Dec 2026 03:45:57 GMT</pubDate>
-      <description>当大模型开始理解材料、结构与工艺，制造业下一幕正在开场</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…</title>
-      <link>https://www.qbitai.com/2026/12/514038.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514038.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:40:23 GMT</pubDate>
-      <description>不必从头训模型</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>AI游戏狂飙后，我在武汉看到了游戏工业新的方向</title>
-      <link>https://www.qbitai.com/2026/12/514008.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514008.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:33:12 GMT</pubDate>
-      <description>全球AI前沿研究，又盯上了游戏</description>
-      <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>ty 1.0</title>
-      <link>https://simonwillison.net/2026/Dec/1/ty/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:53:09 GMT</pubDate>
-      <description>ty 1.0 Astral&#39;s fast type checker for Python has hit 1.0, and they now &quot;recommend it for production use&quot;. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of…</description>
-      <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Quoting Josh Dunsterville</title>
-      <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:10:18 GMT</pubDate>
-      <description>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…</description>
-      <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>The Organizational AI Gap</title>
-      <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
-      <guid isPermaLink="true">https://www.oneusefulthing.org/p/the-organizational-ai-gap</guid>
-      <pubDate>Mon, 30 Nov 2026 22:03:20 GMT</pubDate>
-      <description>I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank…</description>
-      <category>One Useful Thing</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>[AINews] Situational Awareness: 2 years in to &quot;The Decade Ahead&quot;</title>
-      <link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
-      <guid isPermaLink="true">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</guid>
-      <pubDate>Mon, 30 Nov 2026 22:02:40 GMT</pubDate>
-      <description>On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended…</description>
-      <category>Latent Space</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
-    </item>
-    <item>
-      <title>Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it</title>
-      <link>https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/</link>
-      <guid isPermaLink="true">https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:20:50 GMT</pubDate>
-      <description>Hacker News 上获得 48 点支持、5 条讨论。</description>
-      <category>Hacker News</category>
       <source url="https://lorryrui.github.io/ai-daily-news/en/issue/2026-12-02.html">AI Daily Brief</source>
     </item>
   </channel>
