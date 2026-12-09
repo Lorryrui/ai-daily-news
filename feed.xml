@@ -5,457 +5,457 @@
     <link>https://lorryrui.github.io/ai-daily-news/index.html</link>
     <description>自动抓取 Product Hunt、TechCrunch 等来源的 AI 动态，每天北京时间 06:00 更新的中文日报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:37:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:39:58 GMT</lastBuildDate>
     <atom:link href="https://lorryrui.github.io/ai-daily-news/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Ante</title>
-      <link>https://www.producthunt.com/products/ante-3</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/ante-3</guid>
-      <pubDate>Mon, 07 Dec 2026 07:22:25 GMT</pubDate>
-      <description>The knowledge base for the AI era</description>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
+      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+      <category>OpenAI</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Exaflop by Luminal</title>
+      <link>https://www.producthunt.com/products/exaflop-by-luminal</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/exaflop-by-luminal</guid>
+      <pubDate>Tue, 08 Dec 2026 04:56:14 GMT</pubDate>
+      <description>Launch a swarm of coding agents that check their work.</description>
       <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Hook Demo</title>
-      <link>https://www.producthunt.com/products/hook-demo</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/hook-demo</guid>
-      <pubDate>Mon, 07 Dec 2026 03:41:44 GMT</pubDate>
-      <description>Social content for your app, cut from your own footage</description>
+      <title>Signal</title>
+      <link>https://www.producthunt.com/products/vouch-4</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/vouch-4</guid>
+      <pubDate>Tue, 08 Dec 2026 02:34:51 GMT</pubDate>
+      <description>Turn one customer interview into a full case study campaign</description>
       <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Miga</title>
-      <link>https://www.producthunt.com/products/miga</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/miga</guid>
-      <pubDate>Mon, 07 Dec 2026 00:27:13 GMT</pubDate>
-      <description>Turn TikTok and Instagram recipes into real recipes</description>
+      <title>Reflex Workflows</title>
+      <link>https://www.producthunt.com/products/reflex-5</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/reflex-5</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:36 GMT</pubDate>
+      <description>Build AI workflows into the software that runs your business</description>
       <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
-      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
-      <description>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>Loopback Inbox</title>
+      <link>https://www.producthunt.com/products/loopback-inbox</link>
+      <guid isPermaLink="true">https://www.producthunt.com/products/loopback-inbox</guid>
+      <pubDate>Mon, 07 Dec 2026 23:51:14 GMT</pubDate>
+      <description>One inbox for every agent you run</description>
+      <category>Product Hunt</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
-      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</guid>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
-      <description>The new label doesn&#39;t indicate that there was no or minimal use of AI in the creation process.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</guid>
-      <pubDate>Mon, 07 Dec 2026 18:26:12 GMT</pubDate>
-      <description>OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new…</description>
+      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <pubDate>Tue, 08 Dec 2026 21:31:00 GMT</pubDate>
+      <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it&#39;s updating its usage policy in light of recent…</description>
       <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
-      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:47:33 GMT</pubDate>
-      <description>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.</description>
+      <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
+      <link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:01:22 GMT</pubDate>
+      <description>The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.</description>
       <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
-      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:09:15 GMT</pubDate>
-      <description>Tesla said it is also dissolving its special committee that was formed to handle the merger.</description>
+      <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+      <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:32:13 GMT</pubDate>
+      <description>“When you imagine an employee joining a company or a business, they understand the company&#39;s mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that&#39;s a huge missing…</description>
       <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Cohere updates its open source transcription model, launches a nano version</title>
-      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <description>Cohere&#39;s Transcription model has a mode to clean speech, which is suitable for dictation.</description>
+      <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+      <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:08:46 GMT</pubDate>
+      <description>For those who can&#39;t help comparing the Nvidia scandal to the Enron scandal of yesteryear, there&#39;s an interesting intersection between the two companies.</description>
       <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
-      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</guid>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
-      <description>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Welcome to the age of AI paranoia</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</guid>
-      <pubDate>Mon, 07 Dec 2026 12:30:00 GMT</pubDate>
-      <description>Hollywood has increasingly embraced AI, but many people have made it clear that they won&#39;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&#39;t open about when…</description>
+      <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <pubDate>Tue, 08 Dec 2026 19:40:46 GMT</pubDate>
+      <description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia&#39;s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated…</description>
       <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
-      <link>https://www.qbitai.com/2026/12/515849.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515849.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:21:18 GMT</pubDate>
-      <description>20万用户验证、覆盖29省招录库</description>
+      <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:20 GMT</pubDate>
+      <description>Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &quot;Humanity has lost control, collectively, over the AI we have created.&quot; The response, he said, should be swift…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
+      <link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:04:02 GMT</pubDate>
+      <description>Quiver&#39;s new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Canva launches Cora, a new AI assistant, after layoffs and slowing growth</title>
+      <link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Canva is hoping to attract more users with its Cora assistant after growth slowdown</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Canva’s new AI agent can design across its entire platform</title>
+      <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
+      <link>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:38 GMT</pubDate>
+      <description>The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Google’s Nano Banana 3 adds layers to take on pro image editing</title>
+      <link>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Google’s Nano Banana 3 AI image generator can match your custom style</title>
+      <link>https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Nori launches an AI agent to help families manage their everyday lives</title>
+      <link>https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity</title>
+      <link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Nothing’s Ear Note is a meeting recorder in a nice pair of headphones</title>
+      <link>https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>The Ear Note’s headphones and case are equally important. | Image: Nothing The AI gadget era might still be a ways off, but there is one type of product that&#39;s already a hit. It goes by many names: Plaud, Pocket, Notta…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Nvidia keeps finding out about chip diversion from journalists</title>
+      <link>https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:47:40 GMT</pubDate>
+      <description>Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Roblox brings its AI game-creation tool Build to the US</title>
+      <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:41:08 GMT</pubDate>
+      <description>Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Nano Banana 3 brings precise creative control to your images</title>
+      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:20:38 GMT</pubDate>
+      <description>Nano Banana 3 brings precise creative control to your images</description>
+      <category>Google DeepMind</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M</title>
+      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party…</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>The Verge’s 2026 in review</title>
+      <link>https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</guid>
+      <pubDate>Tue, 08 Dec 2026 13:35:49 GMT</pubDate>
+      <description>2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve…</description>
+      <category>The Verge</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it&#39;s betting…</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>Instinct and DoorDash team up for agent-led deliveries</title>
+      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:21:34 GMT</pubDate>
+      <description>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.</description>
+      <category>TechCrunch</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
+      <link>https://www.qbitai.com/2026/12/516051.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516051.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:42:49 GMT</pubDate>
+      <description>把中国智算实战经验带向全球</description>
       <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
-      <link>https://www.qbitai.com/2026/12/515845.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515845.html</guid>
-      <pubDate>Mon, 07 Dec 2026 09:22:45 GMT</pubDate>
-      <description>蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM</description>
+      <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
+      <link>https://www.qbitai.com/2026/12/516032.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516032.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:31:18 GMT</pubDate>
+      <description>站到人与AI第一次交换意图的入口</description>
       <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>A web app for running live transcription through Cohere Transcribe 2</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 GMT</pubDate>
-      <description>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for…</description>
-      <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>倒计时1天！明天一起MEET2027！</title>
+      <link>https://www.qbitai.com/2026/12/515992.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515992.html</guid>
+      <pubDate>Tue, 08 Dec 2026 10:33:26 GMT</pubDate>
+      <description>就在明天，不见不散！</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>datasette-llm 0.3a0</title>
-      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 07:03:41 GMT</pubDate>
-      <description>Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority…</description>
-      <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
+      <link>https://www.qbitai.com/2026/12/515980.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515980.html</guid>
+      <pubDate>Tue, 08 Dec 2026 08:12:21 GMT</pubDate>
+      <description>守护从终端到边缘的核心数据资产</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>LLM UI Smells &amp; How to Avoid Them</title>
-      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm-ui-smells/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:33:18 GMT</pubDate>
-      <description>LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&quot;, &quot;No X, no Y&quot;, &quot;that&#39;s why X mattered&quot;, etc. The more you lean into tools like Claude to help with UI design…</description>
-      <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
+      <link>https://www.qbitai.com/2026/12/515954.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515954.html</guid>
+      <pubDate>Tue, 08 Dec 2026 05:59:40 GMT</pubDate>
+      <description>87美元搓出复杂3D大作</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Amodei walks back AI Pacing</title>
-      <link>https://twitter.com/DarioAmodei/status/2129780817027379486</link>
-      <guid isPermaLink="true">https://twitter.com/DarioAmodei/status/2129780817027379486</guid>
-      <pubDate>Mon, 07 Dec 2026 19:48:31 GMT</pubDate>
-      <description>Hacker News 上获得 20 点支持、12 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>当算力狂奔，谁来调度数据中心的”算电热冷”？</title>
+      <link>https://www.qbitai.com/2026/12/515936.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515936.html</guid>
+      <pubDate>Tue, 08 Dec 2026 02:58:28 GMT</pubDate>
+      <description>光合智能物理 AI 引擎，重构算力基础设施“确定性”</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>NYC Schools Shut Off AI Features in Google Search: &#39;We Are Taking a Stand&#39;</title>
-      <link>https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/</link>
-      <guid isPermaLink="true">https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:47:02 GMT</pubDate>
-      <description>Hacker News 上获得 116 点支持、74 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</title>
+      <link>https://www.qbitai.com/2026/12/515917.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515917.html</guid>
+      <pubDate>Tue, 08 Dec 2026 02:51:50 GMT</pubDate>
+      <description>45秒直出、70个全模态参考</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Ask HN: Is AI &quot;Skill&quot; Irrelevant?</title>
-      <link>https://news.ycombinator.com/item?id=50796504</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50796504</guid>
-      <pubDate>Mon, 07 Dec 2026 15:39:06 GMT</pubDate>
-      <description>Hacker News 上获得 302 点支持、270 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座</title>
+      <link>https://www.qbitai.com/2026/12/515914.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515914.html</guid>
+      <pubDate>Tue, 08 Dec 2026 02:50:12 GMT</pubDate>
+      <description>OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Ask HN: Is there a real need for agentic transactions?</title>
-      <link>https://news.ycombinator.com/item?id=50796130</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50796130</guid>
-      <pubDate>Mon, 07 Dec 2026 15:10:53 GMT</pubDate>
-      <description>Hacker News 上获得 16 点支持、17 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局</title>
+      <link>https://www.qbitai.com/2026/12/515904.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515904.html</guid>
+      <pubDate>Tue, 08 Dec 2026 02:39:47 GMT</pubDate>
+      <description>比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>A California lawmaker wants to stop AI from being used to write the state&#39;s laws</title>
-      <link>https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban</guid>
-      <pubDate>Mon, 07 Dec 2026 14:40:50 GMT</pubDate>
-      <description>Hacker News 上获得 30 点支持、5 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
+      <title>比亚迪11月销量超50万辆创新高 连续7个月同比增长</title>
+      <link>https://www.qbitai.com/2026/12/515899.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515899.html</guid>
+      <pubDate>Tue, 08 Dec 2026 02:34:04 GMT</pubDate>
+      <description>比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长</description>
+      <category>量子位</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>The Flattening of Culture Enters the A.I. Era</title>
-      <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
-      <guid isPermaLink="true">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</guid>
-      <pubDate>Mon, 07 Dec 2026 13:37:15 GMT</pubDate>
-      <description>Hacker News 上获得 161 点支持、129 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Eavesdropping on the NSA – What Are They Telling the AI Labs?</title>
-      <link>https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/</link>
-      <guid isPermaLink="true">https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/</guid>
-      <pubDate>Mon, 07 Dec 2026 08:45:33 GMT</pubDate>
-      <description>Hacker News 上获得 39 点支持、2 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
-      <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
-      <guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
-      <pubDate>Mon, 07 Dec 2026 07:08:03 GMT</pubDate>
-      <description>Hacker News 上获得 245 点支持、99 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks</title>
-      <link>https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government</link>
-      <guid isPermaLink="true">https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government</guid>
-      <pubDate>Mon, 07 Dec 2026 05:12:43 GMT</pubDate>
-      <description>Hacker News 上获得 26 点支持、2 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption</title>
-      <link>https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/</guid>
-      <pubDate>Mon, 07 Dec 2026 02:37:57 GMT</pubDate>
-      <description>Hacker News 上获得 19 点支持、10 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-08.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Opaline</title>
-      <link>https://www.producthunt.com/products/rudel</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/rudel</guid>
-      <pubDate>Sun, 06 Dec 2026 20:27:39 GMT</pubDate>
-      <description>Local analytics for Claude Code, Codex and Antigravity</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>OpenBase by Afterfault</title>
-      <link>https://www.producthunt.com/products/openbase-by-afterfault</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/openbase-by-afterfault</guid>
-      <pubDate>Sun, 06 Dec 2026 16:56:30 GMT</pubDate>
-      <description>Browser infrastructure for AI agents</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>FirstRun</title>
-      <link>https://www.producthunt.com/products/firstrun</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/firstrun</guid>
-      <pubDate>Sun, 06 Dec 2026 16:56:06 GMT</pubDate>
-      <description>Free AI onboarding audits on your own Claude plan</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Prestream</title>
-      <link>https://www.producthunt.com/products/prestream</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/prestream</guid>
-      <pubDate>Sun, 06 Dec 2026 15:47:49 GMT</pubDate>
-      <description>Interview answers in your Mac&#39;s notch, 100% local</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Index for Mac</title>
-      <link>https://www.producthunt.com/products/unite-for-macos</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/unite-for-macos</guid>
-      <pubDate>Sun, 06 Dec 2026 15:37:59 GMT</pubDate>
-      <description>A Finder that finds things for you</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Morrow - Company Brain / Company OS</title>
-      <link>https://www.producthunt.com/products/morrow-5</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/morrow-5</guid>
-      <pubDate>Sun, 06 Dec 2026 12:03:26 GMT</pubDate>
-      <description>One brain for your company&#39;s people and AI agents</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>HelpRange</title>
-      <link>https://www.producthunt.com/products/helprange</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/helprange</guid>
-      <pubDate>Sun, 06 Dec 2026 09:09:23 GMT</pubDate>
-      <description>Let buyers ask their own AI about your data room</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Motn 2.0</title>
-      <link>https://www.producthunt.com/products/motn-ai</link>
-      <guid isPermaLink="true">https://www.producthunt.com/products/motn-ai</guid>
-      <pubDate>Sun, 06 Dec 2026 02:20:33 GMT</pubDate>
-      <description>Make video ads in Claude &amp; ChatGPT, edit them on a canvas</description>
-      <category>Product Hunt</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:42:49 GMT</pubDate>
-      <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:03:40 GMT</pubDate>
-      <description>This was probably inevitable.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:22 GMT</pubDate>
-      <description>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Apple could build an App Store for AI agents</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
-      <pubDate>Sun, 06 Dec 2026 19:11:59 GMT</pubDate>
-      <description>We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
-      <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:32:36 GMT</pubDate>
-      <description>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”</description>
-      <category>TechCrunch</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>YouTube is demonetizing AI music</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
-      <pubDate>Sun, 06 Dec 2026 16:21:15 GMT</pubDate>
-      <description>YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
-      <pubDate>Sat, 05 Dec 2026 22:46:47 GMT</pubDate>
-      <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir&#39;s holiday party. Dozens of artists, including residents like DJ Haram…</description>
-      <category>The Verge</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
-    </item>
-    <item>
-      <title>The Case for AI Systems Engineering</title>
-      <link>https://latent.space/p/aisys/</link>
-      <guid isPermaLink="true">https://latent.space/p/aisys/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:52:58 GMT</pubDate>
-      <description>Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026. It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI…</description>
+      <title>⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</title>
+      <link>https://latent.space/p/apify/</link>
+      <guid isPermaLink="true">https://latent.space/p/apify/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the…</description>
       <category>Latent Space</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
-      <link>https://www.qbitai.com/2026/12/515599.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
-      <pubDate>Sun, 06 Dec 2026 04:13:24 GMT</pubDate>
-      <description>Agent框架也有苦涩的教训</description>
+      <title>1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank</title>
+      <link>https://www.qbitai.com/2026/12/515891.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515891.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:01:02 GMT</pubDate>
+      <description>做出“影像云平台+大模型”长期运营新模式</description>
       <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
-      <link>https://www.qbitai.com/2026/12/515585.html</link>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
-      <pubDate>Sun, 06 Dec 2026 04:01:42 GMT</pubDate>
-      <description>皮衣换成了夹克，没变的是面临的危机。</description>
+      <title>KV Cache成本狂降99.4%！MiniMax源神启动</title>
+      <link>https://www.qbitai.com/2026/12/515883.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515883.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:50:07 GMT</pubDate>
+      <description>MiniMax M4还在发力</description>
       <category>量子位</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</title>
-      <link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
-      <guid isPermaLink="true">https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</guid>
-      <pubDate>Sun, 06 Dec 2026 05:37:01 GMT</pubDate>
-      <description>What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind…</description>
+      <title>How Web Time Travel Helps Post-Train Models in Forecasting</title>
+      <link>https://latent.space/p/time-travel/</link>
+      <guid isPermaLink="true">https://latent.space/p/time-travel/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <description>The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is…</description>
       <category>Latent Space</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:57:34 GMT</pubDate>
-      <description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite…</description>
+      <title>Quoting Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/anthropic/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:25 GMT</pubDate>
+      <description>Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic, Updates to…</description>
       <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>datasette-llm 0.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:12:52 GMT</pubDate>
-      <description>Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the…</description>
+      <title>🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs</title>
+      <link>https://latent.space/p/multiply/</link>
+      <guid isPermaLink="true">https://latent.space/p/multiply/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:44:03 GMT</pubDate>
+      <description>“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the…</description>
+      <category>Latent Space</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 GMT</pubDate>
+      <description>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&#39;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem…</description>
       <category>Simon Willison</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>StudyBolt – Every AI study tool combined into one platform</title>
-      <link>https://studybolt.ai/</link>
-      <guid isPermaLink="true">https://studybolt.ai/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:59:31 GMT</pubDate>
-      <description>Hacker News 上获得 106 点支持、0 条讨论。</description>
-      <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <title>[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report</title>
+      <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</guid>
+      <pubDate>Tue, 08 Dec 2026 04:26:52 GMT</pubDate>
+      <description>The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv, we asked everyone for the one paper they’d send a…</description>
+      <category>Latent Space</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>NSA weighing restrictions on AI-powered cryptography work</title>
-      <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
-      <guid isPermaLink="true">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:13 GMT</pubDate>
-      <description>Hacker News 上获得 475 点支持、497 条讨论。</description>
+      <title>Why I worry about superhuman AI persuasion</title>
+      <link>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</link>
+      <guid isPermaLink="true">https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</guid>
+      <pubDate>Tue, 08 Dec 2026 19:15:16 GMT</pubDate>
+      <description>Hacker News 上获得 54 点支持、77 条讨论。</description>
       <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
     <item>
-      <title>Show HN: Opsh – A terminal AI assistant for Linux servers over SSH</title>
-      <link>https://opsh.dev/</link>
-      <guid isPermaLink="true">https://opsh.dev/</guid>
-      <pubDate>Sun, 06 Dec 2026 17:20:26 GMT</pubDate>
-      <description>Hacker News 上获得 33 点支持、21 条讨论。</description>
+      <title>Anthropic restricts Claude AI models from being used to break cryptography</title>
+      <link>https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html</guid>
+      <pubDate>Tue, 08 Dec 2026 19:08:47 GMT</pubDate>
+      <description>Hacker News 上获得 25 点支持、7 条讨论。</description>
       <category>Hacker News</category>
-      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-07.html">AI 日报</source>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
+    </item>
+    <item>
+      <title>A.I. may threaten vital tool for digital security, NSA fears</title>
+      <link>https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ</guid>
+      <pubDate>Tue, 08 Dec 2026 18:55:56 GMT</pubDate>
+      <description>Hacker News 上获得 48 点支持、74 条讨论。</description>
+      <category>Hacker News</category>
+      <source url="https://lorryrui.github.io/ai-daily-news/issue/2026-12-09.html">AI 日报</source>
     </item>
   </channel>
 </rss>
